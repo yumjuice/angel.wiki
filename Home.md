@@ -58,6 +58,24 @@
 }
 ```
 
+**실패 응답**  
+```
+{  
+  success: false,  
+  message: '해당 아이디가 존재하지 않습니다.',
+  errors: null,
+  data: null
+}
+```
+```
+{  
+  success: false,  
+  message: '비밀번호가 틀렸습니다.',
+  errors: null,
+  data: null
+}
+```
+
 ---
 
 ### 전체 식당 리스트
