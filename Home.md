@@ -1,25 +1,33 @@
 # API List
 
-## 회원가입
-
-**endpoint**  
+### 회원가입
 
 `POST /users`  
 
-**data params**
-  
+**데이터 파라미터**  
 |key|type|required|
 |---|-----|:----:|
-|userId|string|O|
-|userPw|string|O|
-|nickName|string|O|
-|phone|||
-|address|||
-|cardNum|||
-|validDate|||
-|cardPw|||
+|userId|string?|O|
+|userPw||O|
+|nickName||O|
+|phone||O|
+|address||O|
+|cardNum||O|
+|validDate||O|
+|cardPw||O|
 
-## 로그인
+**성공 응답**  
+`{  
+success: true,  
+message: '회원가입성공',
+errors: null,
+data: null  
+}`
+
+---
+
+### 로그인
+
 `POST /auth`
 
 ### 전체 식당 리스트
