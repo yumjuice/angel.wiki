@@ -185,9 +185,9 @@ https://angel-mkit.herokuapp.com
     description: '제일 맛있는 집',
     category: 001 /* category id  */
     items: [
-       { name: '고구마피자', price: 10000, img: 'https://img200.png' recipe: 'https://img201.png' },
-       { name: '감자피자', price: 20000, img: 'https://img300.png' recipe: 'https://img301.png' },
-       { name: '콤비네이션', price: 30000, img: ''https://img400.png', recipe: 'https://img401.png' }
+       { id:001, name: '고구마피자', price: 10000, img: 'https://img200.png' recipe: 'https://img201.png', description:'고구마가 가득' },
+       { id:001, name: '감자피자', price: 20000, img: 'https://img300.png' recipe: 'https://img301.png',description:'감자가 가득' },
+       { id:001, name: '콤비네이션', price: 30000, img: ''https://img400.png', recipe: 'https://img401.png', description:'이것저것 가득' }
     ],
   }  
 }
