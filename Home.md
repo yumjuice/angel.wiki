@@ -132,9 +132,23 @@
 
 `GET /users`
 
+**데이터 파라미터**  
+header
+|key|type|required|
+|---|-----|:----:|
+|token|string토큰값|O|
 **성공 응답**  
 ```
 {  
+    "success": true,
+    "message": "유저 정보",
+    "errors": null,
+    "data": {
+        "userId": "5",
+        "nickName": "ssss",
+        "phone": "12",
+        "address": "wn"
+    }
 }
 ```
 
