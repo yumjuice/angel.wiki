@@ -86,7 +86,18 @@
 
 **성공 응답**  
 ```
-{  
+{
+  success: true,  
+  message: '',
+  errors: null,
+  data: {
+    categories: [
+      { id:001, category: '양식', img: 'https://image01.png' },
+      { id:001, category: '중식', img: 'https://image02.png' },
+      { id:001, category: '한식', img: 'https://image03.png' },
+      ...
+    ]
+  }  
 }
 ```
 
@@ -98,7 +109,25 @@
 
 **성공 응답**  
 ```
-{  
+{ 
+  success: true,  
+  message: '',
+  errors: null,
+  data: {
+    restaurants: [
+      { 
+        id:001, 
+        name: '맛있는 피자집', 
+        phone: '021231234',  
+        address: '서울 무슨구 무슨동 123', 
+        img: 'https://img100.jpg',
+        description: '제일 맛있는 집',
+        category: 001 /* category id  */
+      },
+      { ... },
+      { ... },
+    ]
+  }  
 }
 ```
 
@@ -110,7 +139,25 @@
 
 **성공 응답**  
 ```
-{  
+{ 
+  success: true,  
+  message: '',
+  errors: null,
+  data: {
+    restaurants: [
+      { 
+        id:001, 
+        name: '맛있는 피자집', 
+        phone: '021231234',  
+        address: '서울 무슨구 무슨동 123', 
+        img: 'https://img100.jpg',
+        description: '제일 맛있는 집',
+        category: 001 /* category id  */
+      },
+      { ... },
+      { ... },
+    ]
+  }  
 }
 ```
 
@@ -122,7 +169,24 @@
 
 **성공 응답**  
 ```
-{  
+{ 
+  success: true,  
+  message: '',
+  errors: null,
+  data: {
+    id:001, 
+    name: '맛있는 피자집', 
+    phone: '021231234',  
+    address: '서울 무슨구 무슨동 123', 
+    img: 'https://img100.jpg',
+    description: '제일 맛있는 집',
+    category: 001 /* category id  */
+    items: [
+       { name: '고구마피자', price: 10000, img: 'https://img200.png' recipe: 'https://img201.png' },
+       { name: '감자피자', price: 20000, img: 'https://img300.png' recipe: 'https://img301.png' },
+       { name: '콤비네이션', price: 30000, img: ''https://img400.png', recipe: 'https://img401.png' }
+    ],
+  }  
 }
 ```
 
