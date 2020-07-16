@@ -17,14 +17,14 @@
 **데이터 파라미터**  
 |key|type|required|
 |---|-----|:----:|
-|userId|string?|O|
-|userPw||O|
-|nickName||O|
-|phone||O|
-|address||O|
-|cardNum||O|
-|validDate||O|
-|cardPw||O|
+|userId|string|O|
+|userPw|string|O|
+|nickName|string|O|
+|phone|string|O|
+|address|string|O|
+|cardNum|string|O|
+|validDate|YYMM01|O|
+|cardPw|string|O|
 
 **성공 응답**  
 ```
@@ -45,8 +45,8 @@
 **데이터 파라미터**  
 |key|type|required|
 |---|-----|:----:|
-|userId|string?|O|
-|userPw||O|
+|userId|string|O|
+|userPw|string|O|
 
 **성공 응답**  
 ```
