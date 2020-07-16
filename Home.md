@@ -137,6 +137,8 @@ header
 |key|type|required|
 |---|-----|:----:|
 |token|string토큰값|O|
+
+
 **성공 응답**  
 ```
 {  
