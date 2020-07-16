@@ -12,7 +12,7 @@
 
 ### 회원가입
 
-`POST /users`  
+`POST /user`  
 
 **데이터 파라미터**  
 |key|type|required|
@@ -194,7 +194,7 @@
 
 ### 유저 데이터
 
-`GET /users`
+`GET /user`
 
 **데이터 파라미터**  
 header
