@@ -149,6 +149,7 @@ https://angel-mkit.herokuapp.com
   message: '',
   errors: null,
   data: {
+    category: '양식',
     restaurants: [
       { 
         id:001, 
