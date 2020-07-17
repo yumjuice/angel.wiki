@@ -237,14 +237,13 @@ header
 |token|string(토큰값)|O|
 
 *body*
-```
-{
-  itemList:[
+|key|type|required|
+|---|-----|:----:|
+|itemList|[
     {itemKey:001 , count:1 },
     {itemKey:002 , count:2 },
-  ]
-}
-```
+  ]|O|
+
 
 
 **성공 응답**  
