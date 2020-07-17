@@ -10,8 +10,8 @@ https://angel-mkit.herokuapp.com
 - [카테고리별-식당-리스트](#카테고리별-식당-리스트)
 - [식당-상세데이터](#식당-상세데이터)
 - [유저-데이터](#유저-데이터)
-- [주문-주문추가](#주문-주문추가)
-- [주문-주문내역조회](#주문-주문내역조회)
+- [주문-주문추가](#주문-추가)
+- [주문-주문내역조회](#주문내역-조회)
 
 ---
 
@@ -223,4 +223,64 @@ header
     }
 }
 ```
+
+---
+
+### 주문 추가
+
+`POST /orderlist`
+
+**데이터 파라미터**  
+*header*
+|key|type|required|
+|---|-----|:----:|
+|token|string(토큰값)|O|
+
+*body*
+```
+{
+  itemList:[
+    {itemKey:001 , count:1 },
+    {itemKey:002 , count:2 },
+  ]
+}
+```
+
+
+**성공 응답**  
+```
+{  
+    "success": true,
+    "message": "주문 성공",
+    "errors": null,
+    "data": null
+}
+```
+
+
+---
+
+### 주문내역 조회
+
+`GET /orderlist`
+
+**데이터 파라미터**  
+*header*
+|key|type|required|
+|---|-----|:----:|
+|token|string(토큰값)|O|
+
+
+**성공 응답**  
+```
+{  
+    "success": true,
+    "message": "주문 내역",
+    "errors": null,
+    "data": {
+      
+    }
+}
+```
+
 
