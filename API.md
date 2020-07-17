@@ -279,7 +279,11 @@ header
     "data": {
      
       "orderList": [
-       {"orderlistKey": 001,
+
+       {
+       "companyKey" : 001,
+       "companyName" : "나나식당",
+       "orderlistKey": 001,
        "orderDate" : '2020-07-17 23:59:59',
        "arrivalDate" : '2020-07-18 23:59:59',
        "state" : "배송중",
