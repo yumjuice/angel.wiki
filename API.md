@@ -239,10 +239,10 @@ header
 *body*
 |key|type|required|
 |---|-----|:----:|
-|itemList|[
-    {itemKey:001 , count:1 },
-    {itemKey:002 , count:2 },
-  ]|O|
+|itemList|[|O|
+| |  {itemKey:001 , count:1 },| |
+| |  {itemKey:002 , count:2 },| |
+| |  ]| |
 
 
 
