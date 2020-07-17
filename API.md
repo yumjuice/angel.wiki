@@ -272,34 +272,59 @@ header
 
 **성공 응답**  
 ```
-{  
+{
     "success": true,
-    "message": "주문 내역",
+    "message": "주문내역",
     "errors": null,
     "data": {
-     
-      "orderList": [
-
-       {
-       "companyKey" : 001,
-       "companyName" : "나나식당",
-       "orderlistKey": 001,
-       "orderDate" : '2020-07-17 23:59:59',
-       "arrivalDate" : '2020-07-18 23:59:59',
-       "state" : "배송중",
-       "itemList" : [
-        { "itemKey" : 001 ,
-          "name" :"짜장면",
-          "img" : www.jpg
-          "price" : 5000,
-          "count" : 1,
-          "description" : "맛있는 짜장면" 
-        },
-        . . .
+        "orderList": [
+            {
+                "companyKey": 1,
+                "companyName": "홍콩반점",
+                "companyImg": "http://blogfiles.naver.net/20110416_125/zizibaek_1302937897840M5dm3_JPEG/%C8%AB%C4%E1%B9%DD%C1%A1.jpg",
+                "orderlistKey": 231,
+                "orderDate": "2020-07-17T14:54:29.000Z",
+                "arrivalDate": "2020-07-18T14:54:29.000Z",
+                "state": "배송중",
+                "itemList": [
+                    {
+                        "itemKey": 1,
+                        "name": "짜장면",
+                        "img": null,
+                        "price": 5000,
+                        "count": 6,
+                        "description": "맛있는 짜장면"
+                    }
+                ]
+            },
+            {
+                "companyKey": 1,
+                "companyName": "홍콩반점",
+                "companyImg": "http://blogfiles.naver.net/20110416_125/zizibaek_1302937897840M5dm3_JPEG/%C8%AB%C4%E1%B9%DD%C1%A1.jpg",
+                "orderlistKey": 221,
+                "orderDate": "2020-07-17T14:23:38.000Z",
+                "arrivalDate": "2020-07-18T14:23:38.000Z",
+                "state": "배송중",
+                "itemList": [
+                    {
+                        "itemKey": 2,
+                        "name": "짬뽕",
+                        "img": null,
+                        "price": 6000,
+                        "count": 2,
+                        "description": "얼큰한 짬뽕"
+                    },
+                    {
+                        "itemKey": 1,
+                        "name": "짜장면",
+                        "img": null,
+                        "price": 5000,
+                        "count": 1,
+                        "description": "맛있는 짜장면"
+                    }
+                ]
+            }
         ]
-       },
-       . . .
-      ]
     }
 }
 ```
