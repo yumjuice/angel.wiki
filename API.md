@@ -277,17 +277,22 @@ header
     "message": "주문 내역",
     "errors": null,
     "data": {
-      "orderlistKey": 001,
-      "orderDate" : '2020-07-17 23:59:59',
-      "arrivalDate" : '2020-07-18 23:59:59',
-      "state" : "배송중",
-      "itemList" : [
-       { "itemKey" : 001 ,
-         "name" :"짜장면",
-         "img" : www.jpg
-         "price" : 5000,
-         "count" : 1,
-         "description" : "맛있는 짜장면" 
+     
+      "orderList": [
+       {"orderlistKey": 001,
+       "orderDate" : '2020-07-17 23:59:59',
+       "arrivalDate" : '2020-07-18 23:59:59',
+       "state" : "배송중",
+       "itemList" : [
+        { "itemKey" : 001 ,
+          "name" :"짜장면",
+          "img" : www.jpg
+          "price" : 5000,
+          "count" : 1,
+          "description" : "맛있는 짜장면" 
+        },
+        . . .
+        ]
        },
        . . .
       ]
