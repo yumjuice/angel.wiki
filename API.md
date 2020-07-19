@@ -125,9 +125,12 @@ https://angel-mkit.herokuapp.com
         name: '맛있는 피자집', 
         phone: '021231234',  
         address: '서울 무슨구 무슨동 123', 
-        img: 'https://img100.jpg',
-        description: '제일 맛있는 집',
+        img: 'https://img100.jpg', //거리 이미지 
+        description: '제일 맛있는 집', //한 줄 소개
         category: 001 /* category id  */
+        isOpen : 0 false / 1 true
+        foodImg : //식당대표 이미지 .jpg
+        detailDescription : 긴 소개
       },
       { ... },
       { ... },
@@ -159,6 +162,9 @@ https://angel-mkit.herokuapp.com
         img: 'https://img100.jpg',
         description: '제일 맛있는 집',
         category: 001 /* category id  */
+        isOpen : 0 false / 1 true
+        foodImg : //식당대표 이미지 .jpg
+        detailDescription : 긴 소개
       },
       { ... },
       { ... },
@@ -187,6 +193,9 @@ https://angel-mkit.herokuapp.com
     img: 'https://img100.jpg',
     description: '제일 맛있는 집',
     category: 001 /* category id  */
+    isOpen : 0 false / 1 true
+    foodImg : //식당대표 이미지 .jpg
+    detailDescription : 긴 소개
     items: [
        { id:001, name: '고구마피자', price: 10000, img: 'https://img200.png' recipe: 'https://img201.png', description:'고구마가 가득' },
        { id:001, name: '감자피자', price: 20000, img: 'https://img300.png' recipe: 'https://img301.png',description:'감자가 가득' },
