@@ -130,7 +130,8 @@ https://angel-mkit.herokuapp.com
         category: 001 /* category id  */
         isOpen : 0 false / 1 true
         foodImg : //식당대표 이미지 .jpg
-        detailDescription : 긴 소개
+        detailDescription : 긴 소개,
+        likeNum : 1 //좋아요 수,
       },
       { ... },
       { ... },
@@ -164,7 +165,8 @@ https://angel-mkit.herokuapp.com
         category: 001 /* category id  */
         isOpen : 0 false / 1 true
         foodImg : //식당대표 이미지 .jpg
-        detailDescription : 긴 소개
+        detailDescription : 긴 소개,
+        likeNum : 1 //좋아요 수,
       },
       { ... },
       { ... },
@@ -195,7 +197,8 @@ https://angel-mkit.herokuapp.com
     category: 001 /* category id  */
     isOpen : 0 false / 1 true
     foodImg : //식당대표 이미지 .jpg
-    detailDescription : 긴 소개
+    detailDescription : 긴 소개,
+    likeNum : 1 //좋아요 수,
     items: [
        { id:001, name: '고구마피자', price: 10000, img: 'https://img200.png' recipe: 'https://img201.png', description:'고구마가 가득' },
        { id:001, name: '감자피자', price: 20000, img: 'https://img300.png' recipe: 'https://img301.png',description:'감자가 가득' },
@@ -338,4 +341,24 @@ header
 }
 ```
 
+---
 
+### 좋아요 추가
+
+`PATCH /restaurants/:id/likenum`
+
+**데이터 파라미터**  
+*header*
+|key|type|required|
+|---|-----|:----:|
+|token|string(토큰값)|O|
+
+**성공 응답**
+```
+{
+    "success": true,
+    "message": "좋아요 추가",
+    "errors": null,
+    "data": null
+}
+```
